@@ -1,0 +1,15 @@
+/workspaces/GerenciamentoTV-/TVVolumeApp/bin/Debug/net8.0/TVVolumeApp
+/workspaces/GerenciamentoTV-/TVVolumeApp/bin/Debug/net8.0/TVVolumeApp.deps.json
+/workspaces/GerenciamentoTV-/TVVolumeApp/bin/Debug/net8.0/TVVolumeApp.runtimeconfig.json
+/workspaces/GerenciamentoTV-/TVVolumeApp/bin/Debug/net8.0/TVVolumeApp.dll
+/workspaces/GerenciamentoTV-/TVVolumeApp/bin/Debug/net8.0/TVVolumeApp.pdb
+/workspaces/GerenciamentoTV-/TVVolumeApp/obj/Debug/net8.0/TVVolumeApp.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/GerenciamentoTV-/TVVolumeApp/obj/Debug/net8.0/TVVolumeApp.AssemblyInfoInputs.cache
+/workspaces/GerenciamentoTV-/TVVolumeApp/obj/Debug/net8.0/TVVolumeApp.AssemblyInfo.cs
+/workspaces/GerenciamentoTV-/TVVolumeApp/obj/Debug/net8.0/TVVolumeApp.csproj.CoreCompileInputs.cache
+/workspaces/GerenciamentoTV-/TVVolumeApp/obj/Debug/net8.0/TVVolumeApp.sourcelink.json
+/workspaces/GerenciamentoTV-/TVVolumeApp/obj/Debug/net8.0/TVVolumeApp.dll
+/workspaces/GerenciamentoTV-/TVVolumeApp/obj/Debug/net8.0/refint/TVVolumeApp.dll
+/workspaces/GerenciamentoTV-/TVVolumeApp/obj/Debug/net8.0/TVVolumeApp.pdb
+/workspaces/GerenciamentoTV-/TVVolumeApp/obj/Debug/net8.0/TVVolumeApp.genruntimeconfig.cache
+/workspaces/GerenciamentoTV-/TVVolumeApp/obj/Debug/net8.0/ref/TVVolumeApp.dll
